@@ -1,160 +1,160 @@
 [[libdeflate]]
 arch = "aarch64"
-git-tree-sha1 = "39633fefa2c22fefb28dca6b6113410aeb50ee6d"
+git-tree-sha1 = "8c53b7d14e5f4ac9a9454638136888999e3305e0"
 os = "macos"
 
     [[libdeflate.download]]
-    sha256 = "8de34f05ce04fdae97af27e039296bce4ead9bafcce445b95485f0f13d54d02f"
-    url = "https://github.com/JuliaBinaryWrappers/libdeflate_jll.jl/releases/download/libdeflate-v1.26.0+1/libdeflate.v1.26.0.aarch64-apple-darwin.tar.gz"
+    sha256 = "2853c021857fd8c177af8bab7ad5fe01fa1b80dcbc47cdab45e6092160060112"
+    url = "https://github.com/JuliaBinaryWrappers/libdeflate_jll.jl/releases/download/libdeflate-v1.27.0+0/libdeflate.v1.27.0.aarch64-apple-darwin.tar.gz"
 [[libdeflate]]
 arch = "aarch64"
-git-tree-sha1 = "b0a2e4cd9980814a58472b6bf734af6f0c5afaba"
+git-tree-sha1 = "47041898725d004f97f5679e15fe1e2575e3249a"
 libc = "glibc"
 os = "linux"
 
     [[libdeflate.download]]
-    sha256 = "abbb0b684978a1a1854459297bd48e987dda90db7285985554d68c24c78262fb"
-    url = "https://github.com/JuliaBinaryWrappers/libdeflate_jll.jl/releases/download/libdeflate-v1.26.0+1/libdeflate.v1.26.0.aarch64-linux-gnu.tar.gz"
+    sha256 = "8e12992e2ff5defa855e897bbe414c1b123c76dc5bc2fd1a94c95670cc36bc60"
+    url = "https://github.com/JuliaBinaryWrappers/libdeflate_jll.jl/releases/download/libdeflate-v1.27.0+0/libdeflate.v1.27.0.aarch64-linux-gnu.tar.gz"
 [[libdeflate]]
 arch = "aarch64"
-git-tree-sha1 = "cf207cbde78fdc06b1998ea1d1b71047171e58f1"
+git-tree-sha1 = "9162edf7d27f568fcf93b1f63e24adf70bf4bedc"
 libc = "musl"
 os = "linux"
 
     [[libdeflate.download]]
-    sha256 = "8b2cfdfcc266b34d5b1f6df1ebadf01f4d89b4c9e7d6d28dabdab5889125306e"
-    url = "https://github.com/JuliaBinaryWrappers/libdeflate_jll.jl/releases/download/libdeflate-v1.26.0+1/libdeflate.v1.26.0.aarch64-linux-musl.tar.gz"
+    sha256 = "581d1e34889d66f3f17beed43e2c68427bbd94043f0ada949129151c9af1000f"
+    url = "https://github.com/JuliaBinaryWrappers/libdeflate_jll.jl/releases/download/libdeflate-v1.27.0+0/libdeflate.v1.27.0.aarch64-linux-musl.tar.gz"
 [[libdeflate]]
 arch = "aarch64"
-git-tree-sha1 = "b72bca83280bef43e21b4443d9678242e2952141"
+git-tree-sha1 = "abd870017ac28b60a4bc53047f238b32d4131916"
 os = "freebsd"
 
     [[libdeflate.download]]
-    sha256 = "131344a02ac3062a102173d649529c6753395169c6fe43d1d40e16a5bb9cf8d7"
-    url = "https://github.com/JuliaBinaryWrappers/libdeflate_jll.jl/releases/download/libdeflate-v1.26.0+1/libdeflate.v1.26.0.aarch64-unknown-freebsd.tar.gz"
+    sha256 = "096bf94535cb7d72aed90d0627d731254bd26f6f6a4b5bafee4e4abe33fc271f"
+    url = "https://github.com/JuliaBinaryWrappers/libdeflate_jll.jl/releases/download/libdeflate-v1.27.0+0/libdeflate.v1.27.0.aarch64-unknown-freebsd.tar.gz"
 [[libdeflate]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "4a9727708a205d75ea27e3e335d0a61d64f12cda"
+git-tree-sha1 = "487436066c8a61fcbaf4704c45f7a0a45f894b0a"
 libc = "glibc"
 os = "linux"
 
     [[libdeflate.download]]
-    sha256 = "9bb6ad18648ad9714f119668dec6d154fcecedf841666624f160eed4f739b8e3"
-    url = "https://github.com/JuliaBinaryWrappers/libdeflate_jll.jl/releases/download/libdeflate-v1.26.0+1/libdeflate.v1.26.0.armv6l-linux-gnueabihf.tar.gz"
+    sha256 = "34e16daced565b141e384f70836d62d319e628480aec2a2c2772d2d01aa0ee2a"
+    url = "https://github.com/JuliaBinaryWrappers/libdeflate_jll.jl/releases/download/libdeflate-v1.27.0+0/libdeflate.v1.27.0.armv6l-linux-gnueabihf.tar.gz"
 [[libdeflate]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "965b2b7fabb3e754aa4da66a352873f1005eb38a"
+git-tree-sha1 = "02f0aab4aa5eace382fc08ad7311580071bb3036"
 libc = "musl"
 os = "linux"
 
     [[libdeflate.download]]
-    sha256 = "dd8f1d54b76618dfe25b7d56bba1ec9dfa6480633152d8469f47b147249adb0e"
-    url = "https://github.com/JuliaBinaryWrappers/libdeflate_jll.jl/releases/download/libdeflate-v1.26.0+1/libdeflate.v1.26.0.armv6l-linux-musleabihf.tar.gz"
+    sha256 = "5b18b6a4bba15528e12b712715950dfd2386da019681e2464667569d249edfa6"
+    url = "https://github.com/JuliaBinaryWrappers/libdeflate_jll.jl/releases/download/libdeflate-v1.27.0+0/libdeflate.v1.27.0.armv6l-linux-musleabihf.tar.gz"
 [[libdeflate]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "5a9a260e041f23ac0953b7b8859d9b9f675a9124"
+git-tree-sha1 = "8dc22c17acb7f4fc40bed92160597e46b59e7c96"
 libc = "glibc"
 os = "linux"
 
     [[libdeflate.download]]
-    sha256 = "a81ea5aacbfc47612045505b36dedb3e2b906e4c0aa5ee65274ca7773c86fba0"
-    url = "https://github.com/JuliaBinaryWrappers/libdeflate_jll.jl/releases/download/libdeflate-v1.26.0+1/libdeflate.v1.26.0.armv7l-linux-gnueabihf.tar.gz"
+    sha256 = "bd8396d8ea802819e3f345bcfc0ae73f7d6ede84c02ef90248aa9ea586a757e6"
+    url = "https://github.com/JuliaBinaryWrappers/libdeflate_jll.jl/releases/download/libdeflate-v1.27.0+0/libdeflate.v1.27.0.armv7l-linux-gnueabihf.tar.gz"
 [[libdeflate]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "8f33b589a85567dfe363908f821b30d0ba2f6721"
+git-tree-sha1 = "dc4d094ffc3228d25963c44e7cbce9276bf082d3"
 libc = "musl"
 os = "linux"
 
     [[libdeflate.download]]
-    sha256 = "845f9910182b9bc2c4a1c61e49ce8f0ed44dd99cecfbb756150f6d01f058924e"
-    url = "https://github.com/JuliaBinaryWrappers/libdeflate_jll.jl/releases/download/libdeflate-v1.26.0+1/libdeflate.v1.26.0.armv7l-linux-musleabihf.tar.gz"
+    sha256 = "d2b47de53836dd7857cd1652e6304104a3e4b23fb0869220cf87b494837061b0"
+    url = "https://github.com/JuliaBinaryWrappers/libdeflate_jll.jl/releases/download/libdeflate-v1.27.0+0/libdeflate.v1.27.0.armv7l-linux-musleabihf.tar.gz"
 [[libdeflate]]
 arch = "i686"
-git-tree-sha1 = "772c346f12fcc595c3561392322fc65578853c71"
+git-tree-sha1 = "fe246e9fae6dc438fef371c5f736f4cbe9ab1705"
 libc = "glibc"
 os = "linux"
 
     [[libdeflate.download]]
-    sha256 = "a2476350b4c4a8091bd4f6ad95ad770d15494239b5d794d02cd3b219010cdd3f"
-    url = "https://github.com/JuliaBinaryWrappers/libdeflate_jll.jl/releases/download/libdeflate-v1.26.0+1/libdeflate.v1.26.0.i686-linux-gnu.tar.gz"
+    sha256 = "836d1b4a1038d3658190aaf0af95e76b909289ff00cabd86c0c4b6ddd09c0e5d"
+    url = "https://github.com/JuliaBinaryWrappers/libdeflate_jll.jl/releases/download/libdeflate-v1.27.0+0/libdeflate.v1.27.0.i686-linux-gnu.tar.gz"
 [[libdeflate]]
 arch = "i686"
-git-tree-sha1 = "c230caafedfcc5c5a2ffe98611eed71efe99d3a9"
+git-tree-sha1 = "5fed4d01b4fe62f00a38d9ea160fd0a7f3de4f8d"
 libc = "musl"
 os = "linux"
 
     [[libdeflate.download]]
-    sha256 = "6a784e37cd41d3505842bab37f3ac48992b2977e4b938f5188a8c9742bdff044"
-    url = "https://github.com/JuliaBinaryWrappers/libdeflate_jll.jl/releases/download/libdeflate-v1.26.0+1/libdeflate.v1.26.0.i686-linux-musl.tar.gz"
+    sha256 = "a9d6cee70b76041a44c6f9ee4340ec1d73f545aef144b4dc4d20ae187412c179"
+    url = "https://github.com/JuliaBinaryWrappers/libdeflate_jll.jl/releases/download/libdeflate-v1.27.0+0/libdeflate.v1.27.0.i686-linux-musl.tar.gz"
 [[libdeflate]]
 arch = "i686"
-git-tree-sha1 = "d6bf59a5cd5851f7635aacc31d3f7079ff45abe5"
+git-tree-sha1 = "8b313553ab617e9ef0dc4949ae65528f292cadb7"
 os = "windows"
 
     [[libdeflate.download]]
-    sha256 = "684a6b4b86f8d878935c1a03235f872bdbac71708f63e9c8c329c0923e982b4a"
-    url = "https://github.com/JuliaBinaryWrappers/libdeflate_jll.jl/releases/download/libdeflate-v1.26.0+1/libdeflate.v1.26.0.i686-w64-mingw32.tar.gz"
+    sha256 = "659d903105e118b8d7be0c1453d80a2f69b0ad9d4d43dd48ace70604a7b2d4ad"
+    url = "https://github.com/JuliaBinaryWrappers/libdeflate_jll.jl/releases/download/libdeflate-v1.27.0+0/libdeflate.v1.27.0.i686-w64-mingw32.tar.gz"
 [[libdeflate]]
 arch = "powerpc64le"
-git-tree-sha1 = "d9c6839d231538f0394f47336810ab7889418833"
+git-tree-sha1 = "ac183cab427b131d49e24840c5b529ff5c826749"
 libc = "glibc"
 os = "linux"
 
     [[libdeflate.download]]
-    sha256 = "9b41ee34bfe51a0c84aa256d3cfff6c0584736f3163d749296ae3d78bc7cd907"
-    url = "https://github.com/JuliaBinaryWrappers/libdeflate_jll.jl/releases/download/libdeflate-v1.26.0+1/libdeflate.v1.26.0.powerpc64le-linux-gnu.tar.gz"
+    sha256 = "16adaccf91ff8f62cb012c0d82cebd2c6e83a7b2e1c937a3d7c0aeb1c0994a2e"
+    url = "https://github.com/JuliaBinaryWrappers/libdeflate_jll.jl/releases/download/libdeflate-v1.27.0+0/libdeflate.v1.27.0.powerpc64le-linux-gnu.tar.gz"
 [[libdeflate]]
 arch = "riscv64"
-git-tree-sha1 = "4e603866d97cc22dc4b877f57255f4beb27ed5ca"
+git-tree-sha1 = "6c9987084c1b664069b59e625e98fd4d4927a867"
 libc = "glibc"
 os = "linux"
 
     [[libdeflate.download]]
-    sha256 = "ac961e53d569c5bb6def5b4a6a3c6dbe98b60395bf2de3969e937cfbbb47b982"
-    url = "https://github.com/JuliaBinaryWrappers/libdeflate_jll.jl/releases/download/libdeflate-v1.26.0+1/libdeflate.v1.26.0.riscv64-linux-gnu.tar.gz"
+    sha256 = "2596dd4e570c7d26b002e50849635a67ce4e800bb74dc5b6c8209c0a3e6c8026"
+    url = "https://github.com/JuliaBinaryWrappers/libdeflate_jll.jl/releases/download/libdeflate-v1.27.0+0/libdeflate.v1.27.0.riscv64-linux-gnu.tar.gz"
 [[libdeflate]]
 arch = "x86_64"
-git-tree-sha1 = "7ddb24b028ecbf833b03cdab8bb5b2611ca8ab83"
+git-tree-sha1 = "6d384e256c94d35f6892473896ba03db1999b5c9"
 os = "macos"
 
     [[libdeflate.download]]
-    sha256 = "e33e5ac2640ce98d64f660b59391daa707d02d1ec1d2921a29bc0b8fe4b0ca83"
-    url = "https://github.com/JuliaBinaryWrappers/libdeflate_jll.jl/releases/download/libdeflate-v1.26.0+1/libdeflate.v1.26.0.x86_64-apple-darwin.tar.gz"
+    sha256 = "cb69be6a5b10c76ee3db787fee6b52a99779957f20c325650c09379f5907c90c"
+    url = "https://github.com/JuliaBinaryWrappers/libdeflate_jll.jl/releases/download/libdeflate-v1.27.0+0/libdeflate.v1.27.0.x86_64-apple-darwin.tar.gz"
 [[libdeflate]]
 arch = "x86_64"
-git-tree-sha1 = "f72666b8635d227227a15511b898bd6b12e2b2b0"
+git-tree-sha1 = "a7d64f2f01e057554235e1ca17377865a824cc67"
 libc = "glibc"
 os = "linux"
 
     [[libdeflate.download]]
-    sha256 = "127fd61021b88ad0b1c799718ee0c3065d7919a649490da9c0f13bd7ea439488"
-    url = "https://github.com/JuliaBinaryWrappers/libdeflate_jll.jl/releases/download/libdeflate-v1.26.0+1/libdeflate.v1.26.0.x86_64-linux-gnu.tar.gz"
+    sha256 = "4ac41d1e3ab9610991f02f785789d6c3a4f1fd722df16bc1a94005a794e776be"
+    url = "https://github.com/JuliaBinaryWrappers/libdeflate_jll.jl/releases/download/libdeflate-v1.27.0+0/libdeflate.v1.27.0.x86_64-linux-gnu.tar.gz"
 [[libdeflate]]
 arch = "x86_64"
-git-tree-sha1 = "78eb5e97e0e050bec155b8a7be79fc1efe3228e1"
+git-tree-sha1 = "d9053a573296f0367ea6d60d6d1c40c43f19c132"
 libc = "musl"
 os = "linux"
 
     [[libdeflate.download]]
-    sha256 = "6cdef7630dbbcf332a6ad107e261a9c18d58665f0b817929e66a5ea834ef9c0f"
-    url = "https://github.com/JuliaBinaryWrappers/libdeflate_jll.jl/releases/download/libdeflate-v1.26.0+1/libdeflate.v1.26.0.x86_64-linux-musl.tar.gz"
+    sha256 = "58ff436cb5d0155653e5572f41f7b6416329b133aa89144223fe12b787d169f8"
+    url = "https://github.com/JuliaBinaryWrappers/libdeflate_jll.jl/releases/download/libdeflate-v1.27.0+0/libdeflate.v1.27.0.x86_64-linux-musl.tar.gz"
 [[libdeflate]]
 arch = "x86_64"
-git-tree-sha1 = "303d02cebbb707d0bb85c4d7745c102ea3ba9119"
+git-tree-sha1 = "08d365162d9ca8e66398905a82ec8228f7fe132a"
 os = "freebsd"
 
     [[libdeflate.download]]
-    sha256 = "bed1bfa03beecca9e66bf3842efb150dbd021a248baba826793343613b9c93e3"
-    url = "https://github.com/JuliaBinaryWrappers/libdeflate_jll.jl/releases/download/libdeflate-v1.26.0+1/libdeflate.v1.26.0.x86_64-unknown-freebsd.tar.gz"
+    sha256 = "ba581f6d308cc70674828d0f05ad97f3584d82fa9ded2a34d658e9c31ec5b2d4"
+    url = "https://github.com/JuliaBinaryWrappers/libdeflate_jll.jl/releases/download/libdeflate-v1.27.0+0/libdeflate.v1.27.0.x86_64-unknown-freebsd.tar.gz"
 [[libdeflate]]
 arch = "x86_64"
-git-tree-sha1 = "771d2bf6d2911e9ae314af4a348caef7a627f50e"
+git-tree-sha1 = "1a536358f36b3aa4c85c6213cedde564613301b4"
 os = "windows"
 
     [[libdeflate.download]]
-    sha256 = "074daa0ed69ba09dbf1ba5e1f4de3cc9080546d57a9f965fa8883407012b5e52"
-    url = "https://github.com/JuliaBinaryWrappers/libdeflate_jll.jl/releases/download/libdeflate-v1.26.0+1/libdeflate.v1.26.0.x86_64-w64-mingw32.tar.gz"
+    sha256 = "f65d997853cda43ef9b031908bf8363959cb979978ab3e6024484fcb26a50f3b"
+    url = "https://github.com/JuliaBinaryWrappers/libdeflate_jll.jl/releases/download/libdeflate-v1.27.0+0/libdeflate.v1.27.0.x86_64-w64-mingw32.tar.gz"
